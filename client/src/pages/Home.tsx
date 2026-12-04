@@ -21,32 +21,32 @@ type PromptItem = {
 const demoPrompts: PromptItem[] = [
   {
     id: "temple", title: "Beyond the clouds", kind: "Image", category: "Fantasy", model: "Midjourney",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-1.webp", featured: true,
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85", featured: true,
     prompt: "An ancient monumental stone temple floating above an endless sea of clouds at sunrise, a tiny lone explorer on the weathered steps for scale, warm amber sunlight piercing through dense morning mist, drifting petals, epic atmospheric depth, cinematic wide composition, detailed stone carvings, volumetric light, fantasy matte painting, rich natural colors, subtle film grain, masterpiece, 8k.",
   },
   {
     id: "neon", title: "After the rain", kind: "Image", category: "Cinematic", model: "Flux",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-2.webp",
+    image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
     prompt: "A lone woman seen from behind with a clear umbrella, crossing a rain-soaked neon Tokyo alley at night, magenta and cyan light reflecting across the wet pavement, layered signs fading into soft atmospheric haze, intimate cinematic framing, natural film grain, deep shadows, analog color grade, editorial street photography, high detail.",
   },
   {
     id: "portrait", title: "Golden hour muse", kind: "Image", category: "Portrait", model: "Midjourney",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-3.webp",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85",
     prompt: "Editorial close-up portrait of a confident young South Asian woman with deep brown skin and short sculptural curls, warm golden-hour key light and soft cool blue edge light, charcoal seamless studio backdrop, direct gaze, real skin texture, luxury fashion campaign, sculptural light and shadow, portrait lens, intentional composition, refined retouching, analog editorial grade.",
   },
   {
     id: "red-scarf", title: "The shape of wind", kind: "Video", category: "Motion", model: "Kling",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-4.webp", featured: true,
+    image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85", featured: true,
     prompt: "A solitary figure in a flowing scarlet coat stands on a black volcanic shoreline as a powerful wind catches a long red silk scarf. The fabric sweeps upward in a graceful spiral, ember flecks trace its path, storm clouds roll over the ocean and distant lightning illuminates the horizon. Slow cinematic push-in, natural cloth motion, atmospheric particles, dramatic blue and crimson contrast, 6 seconds, seamless ending.",
   },
   {
     id: "forest", title: "A garden in orbit", kind: "Image", category: "Surreal", model: "Flux",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-1.webp",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85",
     prompt: "A lush secret garden suspended inside a glass sphere above a quiet ocean, miniature willow trees and moss-covered stone arch, drifting fireflies, distant blue planets, dawn fog and tiny droplets on the glass, serene surrealism, elegant editorial fantasy illustration, soft atmospheric light, fine organic detail, muted jade and warm ivory palette.",
   },
   {
     id: "motion", title: "Light on the move", kind: "Video", category: "Motion", model: "Runway",
-    image: "/manus-storage/public/async-images/ydZROYErsqMkmU6IgOag68/image-2.webp",
+    image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
     prompt: "A quiet empty city street at blue hour. A single glowing ribbon of warm golden light begins to flow along the wet pavement, weaving around street corners and rising briefly like a ribbon in the breeze. Camera follows with a smooth low tracking shot, reflections ripple naturally, gentle rain, restrained cinematic atmosphere, 7 seconds, smooth motion, no cuts.",
   },
   ...photographyPrompts,
