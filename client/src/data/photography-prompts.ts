@@ -146,6 +146,19 @@ const groups: Group[] = [
   ]],
 ];
 
+const categoryPreviewImages: Record<string, string> = {
+  "Color grading": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+  "HDR & dynamic range": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+  "Composition": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85",
+  "Camera angle & perspective": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85",
+  "Lighting style": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85",
+  "Lens & camera settings": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=85",
+  "Mood & atmosphere": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+  "Background & environment": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+  "Texture, detail & realism": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=85",
+  "Time of day & weather": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85",
+  "Style & aesthetic": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85",
+};
 export const photographyPrompts: PhotographyPrompt[] = groups.flatMap(([group, codes]) =>
   codes.map(([code, description], index) => ({
     id: `photo-code-${group.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${index}`,
@@ -153,7 +166,7 @@ export const photographyPrompts: PhotographyPrompt[] = groups.flatMap(([group, c
     prompt: `ChatGPT Image prompt: Create or edit an image using this photography direction: ${description} Keep the main subject and scene from my request, apply this direction naturally, and avoid adding text unless I ask for it. (Reference tag: ${code.replace(/^\//, "")})`,
     kind: "Image" as const,
     category: group,
-    image: "",
+    image: categoryPreviewImages[group] || "",
     model: "ChatGPT",
   })),
 );
